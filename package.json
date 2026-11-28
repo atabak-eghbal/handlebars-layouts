@@ -33,7 +33,7 @@
     "zuul": "zuul --local -- test/handlebars-layouts.spec.js"
   },
   "devDependencies": {
-    "browserify": "^10.2.4",
+    "browserify": "^17.0.1",
     "c8": "^12.0.0",
     "consolidate": "^1.0.4",
     "coveralls": "^2.11.2",

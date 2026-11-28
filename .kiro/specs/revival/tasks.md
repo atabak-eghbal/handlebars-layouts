@@ -125,7 +125,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:gulp-eslint_
-- [ ] 15. Upgrade `gulp-istanbul` to the latest major version
+- [x] 15. Upgrade `gulp-istanbul` to the latest major version (Done in task 1: `gulp-istanbul` was removed with the gulp 3 pipeline, so there is nothing to upgrade.)
   - Upgrade `gulp-istanbul` from `0.10.4` to `1.1.3`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 0.10.4 (npm registry, https://www.npmjs.com/package/gulp-istanbul/v/0.10.4)

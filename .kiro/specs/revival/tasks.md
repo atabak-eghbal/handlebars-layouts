@@ -76,7 +76,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:browserify_
-- [ ] 9. Upgrade `consolidate` to the latest major version
+- [x] 9. Upgrade `consolidate` to the latest major version (Done in task 4: consolidate is already on ^1.0.4.)
   - Upgrade `consolidate` from `0.13.1` to `1.0.4`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - If `consolidate` was already replaced by an earlier task, mark this task done without changes.

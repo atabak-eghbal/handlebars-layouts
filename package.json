@@ -42,7 +42,7 @@
     "handlebars": "^4.7.10",
     "mocha": "^11.7.0",
     "through2": "^5.0.13",
-    "vinyl-fs": "^3.0.3",
+    "vinyl-fs": "^4.0.2",
     "vinyl-source-stream": "^1.1.0",
     "zuul": "^3.0.0"
   },

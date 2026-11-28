@@ -157,7 +157,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:through2_
-- [ ] 19. Upgrade `vinyl-fs` to the latest major version
+- [x] 19. Upgrade `vinyl-fs` to the latest major version
   - Upgrade `vinyl-fs` from `1.0.0` to `4.0.2`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 1.0.0 (npm registry, https://www.npmjs.com/package/vinyl-fs/v/1.0.0)

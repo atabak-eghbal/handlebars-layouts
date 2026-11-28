@@ -85,7 +85,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:consolidate_
-- [ ] 10. Upgrade `coveralls` to the latest major version
+- [x] 10. Upgrade `coveralls` to the latest major version
   - Upgrade `coveralls` from `2.13.3` to `3.1.1`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 2.13.3 (npm registry, https://www.npmjs.com/package/coveralls/v/2.13.3)

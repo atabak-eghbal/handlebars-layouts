@@ -35,7 +35,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 3_
   - _Findings: deprecated-dependency:consolidate_
-- [ ] 5. Fix known vulnerabilities in `handlebars`
+- [x] 5. Fix known vulnerabilities in `handlebars`
   - Upgrade `handlebars` to the smallest version that fixes the advisories listed under Evidence.
   - Do not jump a major version unless that is the only fix; if it is, say so before changing code.
   - Evidence: GHSA-2cf5-4w76-r9qv (high): GHSA-2cf5-4w76-r9qv: Arbitrary Code Execution in handlebars (OSV.dev, https://osv.dev/vulnerability/GHSA-2cf5-4w76-r9qv)

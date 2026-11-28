@@ -17,11 +17,11 @@
 		{{#each users}}
 			{{#embed "media"}}
 				{{#content "image"}}
-					<img src="{{../../picture}}" alt="" />
+					<img src="{{../picture}}" alt="" />
 				{{/content}}
 
 				{{#content "body"}}
-					<p>{{../../name.first}} {{../../name.last}}</p>
+					<p>{{../name.first}} {{../name.last}}</p>
 				{{/content}}
 			{{/embed}}
 		{{/each}}

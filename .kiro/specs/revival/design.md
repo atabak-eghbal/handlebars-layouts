@@ -34,3 +34,8 @@ The repository declares an end-of-life Node.js release. The revival targets Node
 |---|---|---|
 | babel-eslint | deprecated-dependency:babel-eslint | Remove without replacement. It was added in 91b2f12 but never set as `parser` in `.eslintrc` (or anywhere else), and the code is plain ES5 that ESLint's default parser handles. The maintained successor `@babel/eslint-parser` would also go unused, since the code has no Babel config. Task 1 already took the gulp-eslint lint step out of `npm test`. |
 | consolidate | deprecated-dependency:consolidate | To be decided by Kiro; record the choice and its reason here before changing code. |
+
+## Task notes
+- Task order: task 5 (handlebars) ran before task 4 (consolidate). consolidate 1.x declares the optional peer `handlebars@^4.7.6`, and npm refuses to install it next to handlebars 3.x.
+- Task 5, handlebars `~3.0` -> `^4.7.10`: this is a major jump, and it is the only fix. GHSA-765h-qjxv-5f44 and GHSA-f2jv-r9rf-7988 are fixed only in 4.7.7, GHSA-9prh-257w-9277 only in 4.0.0, and GHSA-p8wg-vrv2-v86f (affects every release from 3.0.0) only in 4.7.10, so 4.7.10 is the smallest version that fixes all of them. This also does task 17.
+- Handlebars 4.0 changed `../` scoping: block helpers that call `options.fn(this)` without changing the context no longer add a depth level. Two e2e fixtures (`test/fixtures/templates/embed.html`, `hash.html`) used `{{../../x}}` inside `{{#content}}` within `{{#each}}`. Under Handlebars 4 the same lookup is written `{{../x}}`. The fixtures were updated, and the expected output files and assertions are unchanged. Library source is unchanged.

@@ -14,8 +14,15 @@
 
 ## Baseline
 Task 1 gets the existing test suite green on Node.js 24. Kiro records the result here when that task is done; every later task keeps this test count or explains the change.
-- Test count: not yet recorded
-- Toolchain changes: not yet recorded
+- Test count: 17 mocha tests (6 in `test/handlebars-layouts.spec.js`, 11 in `test/handlebars-layouts.e2e.js`), all passing on Node.js 24. `test/express.js` is a manual demo server, not a test.
+- First failure before the change: `npm install` ran `prepublish` (`gulp build`), and gulp 3 crashed on Node.js 24 with `ReferenceError: primordials is not defined` (graceful-fs 3 via vinyl-fs 0.3). vinyl-fs 1 (used by the e2e test) fails the same way.
+- Toolchain changes:
+  - Removed the gulp 3 pipeline (`gulpfile.js`, `gulp`, `gulp-eslint`, `gulp-istanbul`, `gulp-mocha`, `gulp-prettify`, `jshint-stylish`).
+  - `npm test` now runs `c8 --reporter=lcov --reporter=text mocha "test/*.{e2e,spec}.js"`: the same test glob and spec reporter as `gulp test`; c8 (^12) replaces gulp-istanbul and still writes `coverage/lcov.info` for `npm run report`. Added `mocha` ^11.7.0 and `c8` ^12.0.0.
+  - `gulp build` became `npm run build` (`browserify index.js --standalone handlebars-layouts -o dist/handlebars-layouts.js`, same options). It runs from `prepublishOnly` instead of `prepublish`, so it no longer runs on every `npm install`.
+  - The lint step (gulp-eslint 0.14) is not part of `npm test` any more. It only printed results and never failed the build. `.eslintrc` is kept for a later ESLint setup.
+  - `vinyl-fs` ^1.0.0 -> ^3.0.3 (test-only dependency of the e2e test), the smallest major that loads on Node.js 24. vinyl-fs 4 also loads but its streamx-based `src` re-throws the error that the "should throw an error if partial is not registered" test expects to catch, so the move to 4 is left to task 19.
+  - No library source and no test changed.
 
 ## Node.js target
 The repository declares an end-of-life Node.js release. The revival targets Node.js 24.

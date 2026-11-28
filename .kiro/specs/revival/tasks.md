@@ -2,7 +2,7 @@
 
 Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
 
-- [ ] 1. Get the patient breathing: establish a green baseline
+- [x] 1. Get the patient breathing: establish a green baseline
   - Goal: on Node.js 24, a clean `npm install --no-audit --no-fund` succeeds and the EXISTING test suite runs and passes. Use the smallest change that works.
   - Start by running the install and the tests as they are, and read the first error. If both already succeed, only confirm that and record the test count.
   - You may replace a dead build or test toolchain (for example gulp or grunt test pipelines) with direct package scripts that run the same test files.

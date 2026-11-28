@@ -180,7 +180,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 6_
   - _Findings: dead-ci:repo_
-- [ ] 22. Add and commit `package-lock.json`
+- [x] 22. Add and commit `package-lock.json`
   - Run `npm install --no-audit --no-fund` and commit the generated `package-lock.json`.
   - Evidence: Lockfiles checked: package-lock.json, yarn.lock, pnpm-lock.yaml, npm-shrinkwrap.json (GitHub, https://github.com/shannonmoeller/handlebars-layouts/tree/50b533b0c02b47d57a6ee4f81531c9e52213b10c)
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.

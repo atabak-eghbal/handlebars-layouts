@@ -3,7 +3,7 @@
 
 var handlebarsLayouts = require('../index'),
 	handlebars = require('handlebars'),
-	expect = require('expect'),
+	expect = require('expect').expect,
 	fs = require('fs'),
 	path = require('path'),
 	through = require('through2'),

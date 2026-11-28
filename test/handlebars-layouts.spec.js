@@ -3,7 +3,7 @@
 
 var handlebarsLayouts = require('../index'),
 	handlebars = require('handlebars'),
-	expect = require('expect');
+	expect = require('expect').expect;
 
 describe('handlebars-layouts spec', function () {
 	var count, hbs;
@@ -23,10 +23,10 @@ describe('handlebars-layouts spec', function () {
 	it('should generate helpers', function () {
 		var helpers = handlebarsLayouts(handlebarsLayouts);
 
-		expect(helpers.extend).toBeA(Function);
-		expect(helpers.embed).toBeA(Function);
-		expect(helpers.block).toBeA(Function);
-		expect(helpers.content).toBeA(Function);
+		expect(helpers.extend).toBeInstanceOf(Function);
+		expect(helpers.embed).toBeInstanceOf(Function);
+		expect(helpers.block).toBeInstanceOf(Function);
+		expect(helpers.content).toBeInstanceOf(Function);
 
 		expect(count).toBe(0);
 	});
@@ -35,10 +35,10 @@ describe('handlebars-layouts spec', function () {
 		it('should register helpers', function () {
 			handlebarsLayouts.register(hbs);
 
-			expect(hbs.helpers.extend).toBeA(Function);
-			expect(hbs.helpers.embed).toBeA(Function);
-			expect(hbs.helpers.block).toBeA(Function);
-			expect(hbs.helpers.content).toBeA(Function);
+			expect(hbs.helpers.extend).toBeInstanceOf(Function);
+			expect(hbs.helpers.embed).toBeInstanceOf(Function);
+			expect(hbs.helpers.block).toBeInstanceOf(Function);
+			expect(hbs.helpers.content).toBeInstanceOf(Function);
 
 			expect(count).toBe(0);
 		});

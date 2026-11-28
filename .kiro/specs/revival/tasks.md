@@ -165,7 +165,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:vinyl-fs_
-- [ ] 20. Upgrade `vinyl-source-stream` to the latest major version
+- [x] 20. Upgrade `vinyl-source-stream` to the latest major version (Removed instead of upgraded: only the gulp build used it, and task 1 replaced that build with the browserify CLI.)
   - Upgrade `vinyl-source-stream` from `1.1.2` to `2.0.0`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 1.1.2 (npm registry, https://www.npmjs.com/package/vinyl-source-stream/v/1.1.2)

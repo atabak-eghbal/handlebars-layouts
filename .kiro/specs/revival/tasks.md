@@ -20,7 +20,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 2_
   - _Findings: runtime-eol:repo_
-- [ ] 3. Replace deprecated dependency `babel-eslint`
+- [x] 3. Replace deprecated dependency `babel-eslint`
   - npm deprecation message: "babel-eslint is now @babel/eslint-parser. This package will no longer receive updates."
   - No replacement is suggested for this package. Choose a maintained replacement per the revival policy, and record the choice and its reason in `.kiro/specs/revival/design.md` before changing code.
   - Evidence: babel-eslint@4.1.8 deprecation message: babel-eslint is now @babel/eslint-parser. This package will no longer receive updates. (npm registry, https://www.npmjs.com/package/babel-eslint/v/4.1.8)

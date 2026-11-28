@@ -32,5 +32,5 @@ The repository declares an end-of-life Node.js release. The revival targets Node
 ## Replacement decisions
 | Package | Finding | Decision |
 |---|---|---|
-| babel-eslint | deprecated-dependency:babel-eslint | To be decided by Kiro; record the choice and its reason here before changing code. |
+| babel-eslint | deprecated-dependency:babel-eslint | Remove without replacement. It was added in 91b2f12 but never set as `parser` in `.eslintrc` (or anywhere else), and the code is plain ES5 that ESLint's default parser handles. The maintained successor `@babel/eslint-parser` would also go unused, since the code has no Babel config. Task 1 already took the gulp-eslint lint step out of `npm test`. |
 | consolidate | deprecated-dependency:consolidate | To be decided by Kiro; record the choice and its reason here before changing code. |

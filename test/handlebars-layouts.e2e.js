@@ -6,7 +6,7 @@ var handlebarsLayouts = require('../index'),
 	expect = require('expect').expect,
 	fs = require('fs'),
 	path = require('path'),
-	through = require('through2'),
+	through = require('through2').default,
 	vinylFs = require('vinyl-fs'),
 
 	config = {

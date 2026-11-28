@@ -149,7 +149,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:handlebars_
-- [ ] 18. Upgrade `through2` to the latest major version
+- [x] 18. Upgrade `through2` to the latest major version
   - Upgrade `through2` from `2.0.3` to `5.0.13`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 2.0.3 (npm registry, https://www.npmjs.com/package/through2/v/2.0.3)

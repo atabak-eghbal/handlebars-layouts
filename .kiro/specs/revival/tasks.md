@@ -173,7 +173,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:vinyl-source-stream_
-- [ ] 21. Replace Travis CI with GitHub Actions
+- [x] 21. Replace Travis CI with GitHub Actions
   - Add `.github/workflows/ci.yml`: check out the code, set up Node.js 24 with `actions/setup-node`, run `npm install --no-audit --no-fund`, then `npm test`.
   - Remove `.travis.yml`.
   - Evidence: CI configuration: .travis.yml present, no .github/workflows/ files (GitHub, https://github.com/shannonmoeller/handlebars-layouts/blob/50b533b0c02b47d57a6ee4f81531c9e52213b10c/.travis.yml)

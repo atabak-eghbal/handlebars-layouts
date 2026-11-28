@@ -59,7 +59,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 4_
   - _Findings: vulnerable-dependency:express_
-- [ ] 7. Upgrade `babel-eslint` to the latest major version
+- [x] 7. Upgrade `babel-eslint` to the latest major version (Done in task 3: babel-eslint was removed, so there is nothing to upgrade.)
   - Upgrade `babel-eslint` from `4.1.8` to `10.1.0`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - If `babel-eslint` was already replaced by an earlier task, mark this task done without changes.

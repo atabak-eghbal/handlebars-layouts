@@ -51,7 +51,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 4_
   - _Findings: vulnerable-dependency:handlebars_
-- [ ] 6. Fix known vulnerabilities in `express`
+- [x] 6. Fix known vulnerabilities in `express`
   - Upgrade `express` to the smallest version that fixes the advisories listed under Evidence.
   - Do not jump a major version unless that is the only fix; if it is, say so before changing code.
   - Evidence: GHSA-qw6h-vgh9-j6wx (low): GHSA-qw6h-vgh9-j6wx: express vulnerable to XSS via response.redirect() (OSV.dev, https://osv.dev/vulnerability/GHSA-qw6h-vgh9-j6wx)

@@ -38,7 +38,7 @@
     "consolidate": "^1.0.4",
     "coveralls": "^2.11.2",
     "expect": "^1.6.0",
-    "express": "^4.12.4",
+    "express": "^4.20.0",
     "handlebars": "^4.7.10",
     "mocha": "^11.7.0",
     "through2": "^2.0.0",

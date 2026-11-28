@@ -141,7 +141,7 @@ Run the tasks in order and follow `.kiro/steering/revival-policy.md`.
   - Verify: run `npm install --no-audit --no-fund` and `npm test`. The test count must equal the baseline test count recorded in `.kiro/specs/revival/design.md`, or you must explain the change. If anything fails, stop and report; do not start the next task.
   - _Requirements: 5_
   - _Findings: majors-behind:gulp-mocha_
-- [ ] 17. Upgrade `handlebars` to the latest major version
+- [x] 17. Upgrade `handlebars` to the latest major version (Done in task 5: handlebars is already on ^4.7.10.)
   - Upgrade `handlebars` from `3.0.3` to `4.7.10`, reading the changelog of every major version in between.
   - Upgrade this one dependency only.
   - Evidence: Version at time of death: 3.0.3 (npm registry, https://www.npmjs.com/package/handlebars/v/3.0.3)

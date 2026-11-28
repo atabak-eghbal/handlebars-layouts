@@ -33,7 +33,7 @@ The repository declares an end-of-life Node.js release. The revival targets Node
 | Package | Finding | Decision |
 |---|---|---|
 | babel-eslint | deprecated-dependency:babel-eslint | Remove without replacement. It was added in 91b2f12 but never set as `parser` in `.eslintrc` (or anywhere else), and the code is plain ES5 that ESLint's default parser handles. The maintained successor `@babel/eslint-parser` would also go unused, since the code has no Babel config. Task 1 already took the gulp-eslint lint step out of `npm test`. |
-| consolidate | deprecated-dependency:consolidate | To be decided by Kiro; record the choice and its reason here before changing code. |
+| consolidate | deprecated-dependency:consolidate | Upgrade to `consolidate@^1.0.4`, the maintained line that the deprecation message itself points to (maintained by Forward Email/ladjs). `consolidate.handlebars` keeps the same API, so `test/express.js` (the manual demo server) needs no change. This also does task 9. |
 
 ## Task notes
 - Task order: task 5 (handlebars) ran before task 4 (consolidate). consolidate 1.x declares the optional peer `handlebars@^4.7.6`, and npm refuses to install it next to handlebars 3.x.
